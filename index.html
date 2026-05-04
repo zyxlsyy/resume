@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>个人简历</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="resume">
+    <!-- 顶部信息：姓名、联系方式 -->
+    <header class="hero card">
+      <div>
+        <p class="eyebrow">Research / Tech Resume</p>
+        <h1>张誉馨</h1>
+      </div>
+
+      <ul class="contact-list">
+        <li><span>邮箱</span><a href="mailto:buzhidaojiaosha@sjtu.edu.cn">buzhidaojiaosha@sjtu.edu.cn</a></li>
+        <li><span>电话</span><a href="tel:+8618635766601">18635766601</a></li>
+        <li><span>GitHub</span><a href="https://github.com/zyx365316" target="_blank" rel="noreferrer">github.com/zyx365316</a></li>
+        <li><span>LinkedIn</span><span>可选，不填写也可以</span></li>
+      </ul>
+    </header>
+
+    <section class="grid">
+      <!-- 左侧：教育背景、技能、获奖经历 -->
+      <div class="column">
+        <section class="card">
+          <h2>教育背景</h2>
+          <div class="item">
+            <div class="item-head">
+              <strong>上海交通大学</strong>
+              <span>2024 - 2028</span>
+            </div>
+            <p>专业：数学与应用数学 - 人工智能双学位</p>
+            <p>年级：2024级，大二。</p>
+            <p>GPA：91；排名：6/72。</p>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>技能</h2>
+          <div class="tags">
+            <span>C</span><span>C++</span><span>Python</span><span>Git</span>
+            <span>LaTeX</span><span>Linux</span><span>Markdown</span><span>数据处理</span>
+          </div>
+          <p class="note">框架/工具示例：PyTorch、TensorFlow、NumPy、Pandas、Matplotlib、VS Code、Jupyter、GitHub。</p>
+        </section>
+
+        <section class="card">
+          <h2>获奖经历（可选）</h2>
+          <div class="item">
+            <div class="item-head">
+              <strong>暂未填写</strong>
+              <span>可选</span>
+            </div>
+            <p>如果后续有竞赛、奖学金或荣誉称号，可以继续补在这里。</p>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>成绩单 / 附件</h2>
+          <a class="upload-link" href="transcript.pdf" target="_blank" rel="noreferrer">查看成绩单 PDF</a>
+          <p class="note">把你的成绩单文件命名为 <code>transcript.pdf</code> 并放到同目录即可。</p>
+        </section>
+      </div>
+
+      <!-- 右侧：科研经历 / 项目经历 -->
+      <div class="column column-wide">
+        <section class="card">
+          <h2>科研经历 / 项目经历</h2>
+
+          <article class="item project">
+            <div class="item-head">
+              <strong>PPTAgent</strong>
+              <span>2025.05 - 2026.05</span>
+            </div>
+            <p>负责页面交互设计、工作流搭建、自我评分系统构建。</p>
+            <p>基于 Slidev 实现按用户需求自动生成完整 PPT，并提供实时预览与修改功能，在学术 PPT 场景中实现即拿即用。</p>
+          </article>
+
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
